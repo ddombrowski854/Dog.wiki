@@ -10,7 +10,7 @@
 	</ul>
 </nav>	     
 <main>
-<h1>Dog</h1>
+<h1>Introduction of the Dog</h1>
 	<body>	
 		<p>The domestic dog, <i>Canis familiaris or Canis lupus familiaris</i>, is a domesticated descendant of the wolf. The dog derived from an ancient, <i>extinct wolf</i>, with the modern grey wolf being the dog's nearest living relative. The dog was the <em>first</em> species to be domesticated by hunter–gatherers over <time>15,000 years</time> ago, before the development of agriculture. Their long association with humans has led dogs to be uniquely adapted to human behavior, leading to a large number of domestic individuals and the ability to thrive on a starch-rich diet that would be inadequate for other <a href="//en.wikipedia.org/wiki/Canidae">canids</a>.</p>
 </main>
