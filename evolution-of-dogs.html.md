@@ -2,8 +2,8 @@
 <nav>
         <h2>Want more information about the dog?</h2>
 <ul>
-	<li><a href="https://github.com/ddombrowski854/Dog/wiki.html">Introduction of the Dog</a></li>
-	<li><a href="https://github.com/ddombrowski854/Dog/wiki/Biology-of-Dog.html">Biology of Dog</a></li>
+	<li><a href="home.html">Introduction of the Dog</a></li>
+	<li><a href="biology of dogs.html">Biology of Dogs</a></li>
 </ul>
 </header>
 <section id="evolution">
