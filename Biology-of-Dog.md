@@ -1,3 +1,11 @@
+<header>
+<nav>
+        <h2>Want more information about the dog?</h2>
+<ul>
+	<li><a href="/Dog/Wiki/">Introduction of the Dog</a></li>
+	<li><a href="/Dog/wiki/Evolution-of-Dog">Evolution of Dog</a></li>
+</ul>
+</header>
 <h2>Biology</h2>
 	<h3>Anatomy</h3>
 		<p>Domestic dogs have been selectively bred for millennia for various behaviors, sensory capabilities, and physical attributes. Modern dog breeds show more variation in size, appearance, and behavior than any other domestic animal.</p>
