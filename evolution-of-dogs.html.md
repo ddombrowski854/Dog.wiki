@@ -1,6 +1,6 @@
 <header>
 <nav>
-        <h2>Want more information about the dog?</h2>
+        <h2>Want more information about dogs?</h2>
 <ul>
 	<li><a href="home.html">Introduction of the Dog</a></li>
 	<li><a href="biology of dogs.html">Biology of Dogs</a></li>
