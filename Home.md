@@ -1,4 +1,14 @@
-      
+<header>
+	<h1>The Dog</h1>
+	<a href="#menu">Jump to the Menu</a> 
+</header>	
+<nav>
+	<h2>Want more information about the Dog?</h2>
+	<ul>
+		<li><a href="evolution.html">Evolution of Dog</a></li>
+		<li><a href="biology.html">Biology of Dog</a></li>
+	</ul>
+</nav>	     
 <main>
 <h1>Dog</h1>
 	<body>	
