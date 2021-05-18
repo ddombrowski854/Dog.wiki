@@ -5,8 +5,8 @@
 <nav>
 	<h2>Want more information about Dogs?</h2>
 	<ul>
-		<li><a href="evolution of dogs.html">Evolution of Dog</a></li>
-		<li><a href="biology of dogs.html">Biology of Dog</a></li>
+		<li><a href="evolution of dogs.html">Evolution of Dogs</a></li>
+		<li><a href="biology of dogs.html">Biology of Dogs</a></li>
 	</ul>
 </nav>	     
 <main>
