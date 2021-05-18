@@ -5,7 +5,7 @@
 <nav>
 	<h2>Want more information about the Dog?</h2>
 	<ul>
-		<li><a href="">Evolution of Dog</a></li>
+		<li><a href="github.com/ddombrowski854/Dog/wiki/Evolution-of-Dog">Evolution of Dog</a></li>
 		<li><a href="github.com/ddombrowski854/Dog/wiki/Biology-of-Dog">Biology of Dog</a></li>
 	</ul>
 </nav>	     
