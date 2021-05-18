@@ -3,7 +3,7 @@
 	<a href="#menu">Jump to the Menu</a> 
 </header>	
 <nav>
-	<h2>Want more information about Dogs?</h2>
+	<h2>Want more information about dogs?</h2>
 	<ul>
 		<li><a href="evolution of dogs.html">Evolution of Dogs</a></li>
 		<li><a href="biology of dogs.html">Biology of Dogs</a></li>
